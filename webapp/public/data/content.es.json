@@ -525,6 +525,8 @@
     ],
     "stack": ["Python", "SQL", "Spark", "Databricks", "Power BI"],
     "cv": {
+      "webEn": "/cv/en/",
+      "webEs": "/cv/es/",
       "en": "assets/cv/Alexander_Sandoval_CV_EN.pdf",
       "es": "assets/cv/Alexander_Sandoval_CV_ES.pdf"
     },

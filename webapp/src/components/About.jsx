@@ -28,15 +28,26 @@ export default function About({ name, role, photo, bio, highlights, stack, cv, l
             </div>
           )}
           {cv && (
-            <div className="about-cv">
-              <span className="about-cv-label">{t.downloadCvLabel}:</span>
-              <motion.a href={cv.en} download className="btn btn-outline about-cv-btn" whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
-                {t.cvEnLabel}
-              </motion.a>
-              <motion.a href={cv.es} download className="btn btn-outline about-cv-btn" whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
-                {t.cvEsLabel}
-              </motion.a>
-            </div>
+            <>
+              <div className="about-cv">
+                <span className="about-cv-label">{t.viewCvLabel}:</span>
+                <motion.a href={cv.webEn} target="_blank" rel="noopener" className="btn btn-outline about-cv-btn" whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
+                  {t.cvEnLabel}
+                </motion.a>
+                <motion.a href={cv.webEs} target="_blank" rel="noopener" className="btn btn-outline about-cv-btn" whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
+                  {t.cvEsLabel}
+                </motion.a>
+              </div>
+              <div className="about-cv">
+                <span className="about-cv-label">{t.downloadCvLabel}:</span>
+                <motion.a href={cv.en} download className="btn btn-outline about-cv-btn" whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
+                  {t.cvEnLabel}
+                </motion.a>
+                <motion.a href={cv.es} download className="btn btn-outline about-cv-btn" whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
+                  {t.cvEsLabel}
+                </motion.a>
+              </div>
+            </>
           )}
           <motion.a
             href={linkedin}
