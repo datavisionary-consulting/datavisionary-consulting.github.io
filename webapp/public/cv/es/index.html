@@ -17,19 +17,19 @@
 <meta name="author" content="Alexander Sandoval"/>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-@page{size:A4;margin:10mm 0 7mm 0}
+@page{size:A4;margin:8mm 0 6mm 0}
 @page:first{margin-top:0}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{font-family:Calibri,Arial,sans-serif;font-size:10pt;line-height:1.17;color:#23233a;background:#e8e6e0;font-variant-ligatures:none}
+body{font-family:Calibri,Arial,sans-serif;font-size:9.5pt;line-height:1.13;color:#23233a;background:#e8e6e0;font-variant-ligatures:none}
 .page{width:210mm;margin:0 auto;background:#fff}
-header{background:#1a1a2e;color:#e8e4dc;padding:5mm 15mm 4mm;border-bottom:1.2mm solid #c8943a;overflow:hidden}
+header{background:#fff;color:#23233a;padding:5mm 15mm 4mm;border-bottom:1.2mm solid #c8943a;overflow:hidden}
 header img{float:right;width:25mm;height:25mm;border-radius:50%;border:.7mm solid #c8943a;object-fit:cover;object-position:center 20%}
-h1{font-family:Georgia,serif;font-size:24pt;line-height:1.15;color:#fff}
-.headline{font-size:12pt;color:#e3b562;margin:1mm 0 2mm}
+h1{font-family:Georgia,serif;font-size:24pt;line-height:1.15;color:#1a1a2e}
+.headline{font-size:12pt;color:#80560f;margin:1mm 0 2mm}
 header p{font-size:10pt}
 a{color:inherit;text-decoration:none}
 main{padding:1mm 15mm 0}
-h2{font-family:Georgia,serif;font-size:12.5pt;color:#1a1a2e;border-bottom:.5mm solid #c8943a;padding-bottom:.6mm;margin:2.2mm 0 1mm;break-after:avoid}
+h2{font-family:Georgia,serif;font-size:12.5pt;color:#1a1a2e;border-bottom:.5mm solid #c8943a;padding-bottom:.6mm;margin:1.6mm 0 .8mm;break-after:avoid}
 h3{font-size:11pt;color:#1a1a2e;break-after:avoid}
 .meta{color:#80560f;font-weight:bold;font-size:9.5pt;margin-bottom:.6mm;break-after:avoid}
 .item{margin-bottom:1.7mm}
@@ -40,6 +40,9 @@ h3+p.meta+ul li:first-child{break-before:avoid}
 li::marker{color:#c8943a}
 .stack{font-size:9.5pt;margin-top:.5mm;break-inside:avoid}
 .certs li{font-size:9.5pt}
+h4{font-size:10pt;color:#1a1a2e;margin-top:.8mm;break-after:avoid}
+.rol{margin-bottom:.4mm}
+.certs-p{font-size:9.3pt}
 @media print{body{background:#fff}}
 
 .bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #d9d4c8;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:10px 16px;font-size:14px}
@@ -82,7 +85,7 @@ header img{width:76px;height:76px;margin-left:12px}h1{font-size:26px}.headline{f
 </header>
 <main>
 <h2>Perfil</h2>
-<p>Licenciado en Negocios Internacionales con más de 5 años en análisis de datos, inteligencia de negocios (BI) y automatización para retail, comercio exterior, finanzas y cumplimiento tributario. Desarrollé soluciones con IA para facturas de importación: controles documentales, Incoterms, tipo de cambio, órdenes de compra y reportes. Uso SQL, Python, Databricks, Azure, Oracle, Power BI y Tableau. Maestría en Inteligencia Artificial en curso. Inglés C1 y portugués B2.</p>
+<p>Licenciado en Negocios Internacionales. Analizo datos desde hace más de 9 años: empecé en Excel con marketing, ventas y reclamos, y en los últimos 5 años pasé a inteligencia de negocios (BI) e ingeniería de datos. En Assist Card, encontrar patrones de fraude en reclamos me llevó a reportería. Hoy desarrollo soluciones de datos e IA para retail, comercio exterior, finanzas y cumplimiento tributario, entre ellas la lectura con IA de facturas de importación: controles documentales, Incoterms, tipo de cambio, órdenes de compra y reportes. Uso SQL, Python, Databricks, Azure, Oracle, Power BI y Tableau. Maestría en Inteligencia Artificial en curso. Inglés C1 y portugués B2.</p>
 <h2>Competencias</h2>
 <p><strong>Comercio exterior:</strong> automatización del control documental, facturas comerciales, Incoterms (EXW, FOB, CFR, CIF), órdenes de compra de importación, USD/EUR/PEN y tipo de cambio, códigos EAN/UPC/GTIN</p>
 <p><strong>Abastecimiento, finanzas y cumplimiento:</strong> órdenes de compra, despachos, recepciones, fill rate, conciliación, libro mayor, registro de compras, libros electrónicos SUNAT (PLE)</p>
@@ -91,6 +94,7 @@ header img{width:76px;height:76px;margin-left:12px}h1{font-size:26px}.headline{f
 <p><strong>Ingeniería de datos y nube:</strong> Databricks, Delta Lake, Unity Catalog, Arquitectura Medallion, ETL, Pandas, Azure Databricks, Azure Synapse, Azure Data Factory, Azure Data Lake, Azure DevOps (CI/CD)</p>
 <p><strong>Bases de datos y ERP:</strong> Oracle Retail (Xstore, Merchandising), Oracle APEX, ORDS, BI Publisher, MySQL</p>
 <p><strong>IA, apps y automatización:</strong> Databricks AI Functions, IA generativa, detección de anomalías, modelado estadístico, Claude Code, Streamlit, Databricks Apps, AppSheet, Power Automate</p>
+<p><strong>Idiomas:</strong> Español (nativo), Inglés (C1), Portugués (B2), Chino (A1)</p>
 <h2>Experiencia Laboral</h2>
 <div class="item"><h3>Data &amp; Analytics Engineer</h3><p class="meta">Lindcorp (retail) | Lima, Perú | Feb 2026 – Presente</p><ul>
 <li><strong>Facturas de importación con IA:</strong> Desarrollé una Databricks App (Streamlit, AI Functions) que lee facturas comerciales de proveedores del exterior y registra proveedor, orden de compra, Incoterm, vencimiento, producto, cantidad, costo y moneda, en reemplazo del registro manual.</li>
@@ -100,22 +104,32 @@ header img{width:76px;height:76px;margin-left:12px}h1{font-size:26px}.headline{f
 <li><strong>Cumplimiento tributario:</strong> Genero y valido libros electrónicos SUNAT (PLE) de gran volumen con PySpark y SQL en Databricks, con auditoría contra el ERP.</li>
 <li><strong>Análisis contable:</strong> Analizo libro mayor, registro de compras y otros datos contables en Python y Power BI para identificar patrones atípicos.</li>
 <li><strong>Detección de anomalías:</strong> Diseño alertas de merma de inventario en Databricks y Oracle ORDS, publicadas en una app móvil de AppSheet.</li>
-<li><strong>Gobierno de Power BI:</strong> Mapeo el linaje de datos desde los modelos semánticos hasta las fuentes y catalogo medidas DAX.</li>
-<li><strong>Causa raíz:</strong> Rastreo diferencias entre sistemas en PL/SQL, BI Publisher, Databricks y Power BI, y pruebo correcciones con evidencia.</li>
-<li><strong>Desarrollo asistido por IA:</strong> Uso Claude Code en VS Code con una base de conocimiento en Markdown (Obsidian).</li></ul>
+<li><strong>Calidad y trazabilidad:</strong> Mapeo el linaje de datos de Power BI hasta las fuentes, catalogo medidas DAX y rastreo diferencias entre sistemas con evidencia.</li></ul>
 <p class="stack"><strong>Stack:</strong> SQL, PL/SQL, Python, PySpark, Databricks (Delta Lake, Unity Catalog, AI Functions, Databricks Apps), Claude Code, Oracle Retail (POS, Merchandising), Oracle APEX, ORDS, BI Publisher, Streamlit, AppSheet, Power BI (DAX), Looker Studio</p></div>
 <div class="item"><h3>Especialista en Integración de Datos</h3><p class="meta">Laureate Peru (educación) | Lima, Perú | Ene 2025 – Nov 2025</p><ul>
-<li><strong>Pipelines de datos:</strong> Construí pipelines de punta a punta en Azure Synapse, Azure Data Factory y Azure Data Lake, con CI/CD en Azure DevOps.</li>
+<li><strong>Pipelines de datos:</strong> Construí pipelines de punta a punta en Azure Synapse, Azure Data Factory y Azure Data Lake, con CI/CD en Azure DevOps, y optimicé consultas y modelos para acelerar los dashboards críticos.</li>
 <li><strong>Reportería ejecutiva:</strong> Desarrollé dashboards en Power BI para finanzas, comercial y gerencia.</li>
 <li><strong>Automatización:</strong> Automaticé con Python y SQL la transformación y la calidad de datos financieros, con lo que bajó el trabajo manual en reportería.</li>
-<li><strong>Rendimiento SQL:</strong> Optimicé consultas SQL y modelos de datos en Azure Synapse para acelerar los dashboards críticos.</li>
 <li><strong>Enlace entre áreas:</strong> Coordiné a ingeniería de datos, BI y finanzas para mantener cifras consistentes.</li></ul>
 <p class="stack"><strong>Stack:</strong> SQL, Python, DAX, Azure Synapse, Azure Data Factory, Azure Data Lake, Azure DevOps, Power BI</p></div>
-<div class="item"><h3>Analista de Reportería</h3><p class="meta">Assist Card Peru (asistencia al viajero) | Lima, Perú | Jun 2021 – Dic 2024</p><ul>
-<li><strong>Tableau y Power BI:</strong> Desarrollé dashboards para gerencia y operaciones sobre el desempeño de una operación 24/7, con campos calculados, parámetros y consultas SQL propias.</li>
-<li><strong>Métricas de tiempo:</strong> Crucé datos de llamadas, WhatsApp y email para medir el tiempo estimado de llegada (ETA) por rol, medio y negocio.</li>
-<li><strong>ETL y reportería:</strong> Construí flujos en Python y SQL para consolidar bases de datos y archivos planos (CSV, TXT), y migré la reportería manual a procesos automatizados.</li></ul>
-<p class="stack"><strong>Stack:</strong> Tableau Desktop, Power BI, SQL, DAX, Python, Power Query</p></div>
+<div class="item"><h3>Assist Card Peru (asistencia al viajero)</h3><p class="meta">Lima, Perú | Jun 2018 – Jun 2020 y Jul 2021 – Dic 2024</p>
+<h4>Analista de Reportería | Mar 2023 – Dic 2024</h4><ul class="rol">
+<li><strong>Productividad operativa:</strong> Desarrollé dashboards en Tableau y Power BI para gerencia y operaciones sobre el desempeño de una operación 24/7, con campos calculados, parámetros y consultas SQL propias.</li>
+<li><strong>Indicadores de servicio:</strong> Crucé datos de llamadas, WhatsApp y email para medir el tiempo estimado de llegada (ETA) por rol, medio y negocio.</li>
+<li><strong>Consolidación de fuentes:</strong> Construí flujos en Python, SQL y Power Query para consolidar bases de datos y archivos planos (CSV, TXT), y migré la reportería manual a procesos automatizados.</li></ul>
+<h4>Analista Senior de Reclamos | Jul 2021 – Feb 2023</h4><ul class="rol">
+<li><strong>Detección de fraude:</strong> Analicé en conjunto reclamos internacionales de reembolso médico contra las condiciones generales de cada producto. Parametricé los casos y encontré patrones por región, hospital, comportamiento y monto que señalaban fraude. Esos resultados me llevaron a reportería.</li></ul>
+<h4>Coordinador de Asistencia Global | Jun 2018 – Jun 2020</h4>
+<p>Gestioné casos internacionales de asistencia médica en inglés, portugués y español, con proveedores de todo el mundo.</p>
+</div>
+<div class="item keep"><h3>Universidad Peruana de Ciencias Aplicadas (UPC)</h3><p class="meta">Asesor Educativo (ventas) | Lima, Perú | Feb 2021 – Jul 2021</p><ul>
+<li><strong>Priorización comercial:</strong> Analicé la base de prospectos para decidir a quién contactar primero en la venta de cursos y programas especializados.</li></ul></div>
+<div class="item keep"><h3>Asociación Hispana Idiomas y Turismo Cultural (escuela de español)</h3><p class="meta">Coordinador de Servicios y Marketing | Lima, Perú | Abr 2015 – May 2016</p>
+<p>Lideré el área de marketing y matrículas de la escuela de español. Analicé en Excel los datos de matrículas y clientes.</p></div>
+<div class="item keep"><h3>Hispana Consultores en Idiomas y Comunicación (consultora de idiomas)</h3><p class="meta">Coordinador de Servicios y Marketing | Lima, Perú | Abr 2014 – Abr 2015</p>
+<p>Lideré marketing y matrículas de la consultora de idiomas.</p></div>
+<div class="item keep"><h3>Prácticas y primeros empleos</h3>
+<p>Avianca Perú, prácticas profesionales (Ago 2012 – May 2013). Banco Central de Reserva del Perú, prácticas preprofesionales en el Departamento de Museo (Ene – Jun 2012). Coesti S.A. (2009). Overall Strategy S.A.C. (2008).</p></div>
 
 <h2>Educación</h2>
 <div class="item keep"><h3>Licenciado en Negocios Internacionales</h3><p class="meta">Universidad Peruana de Ciencias Aplicadas (UPC) | Lima, Perú | Estudios 2017 – 2023</p><p>Comercio internacional, economía, finanzas, contabilidad, logística y cadena de suministro. Trabajo de Suficiencia Profesional (coautor, 2026): automatización del procesamiento de facturas multiidioma en el abastecimiento de una empresa importadora.</p></div>
@@ -128,22 +142,7 @@ header img{width:76px;height:76px;margin-left:12px}h1{font-size:26px}.headline{f
 <div class="item keep"><h3>Benchmark de extracción de facturas (tesis de maestría)</h3><p class="meta">2026 – Presente | <a href="https://github.com/kevsanmm/invoice-extraction-benchmark">github.com/kevsanmm/invoice-extraction-benchmark</a></p><p>Comparación de modelos de IA para extraer datos de 275 facturas.</p></div>
 <div class="item keep"><h3>Training Lab: Plataforma de Aprendizaje</h3><p class="meta">2026 – Presente | <a href="https://datavisionary-consulting.github.io/vision-lab/">datavisionary-consulting.github.io/vision-lab</a></p><p>App web en React/Vite con repetición espaciada y contenido generado con IA para practicar ingeniería de datos, negocios e inglés. Incluye un simulador completo del examen IELTS.</p></div>
 <h2>Certificaciones</h2>
-<ul class="certs">
-<li><a href="https://www.coursera.org/account/accomplishments/verify/QFUJ2F78X4EP">Linear Algebra for Machine Learning and Data Science</a> | DeepLearning.AI, Coursera | Mar 2026</li>
-<li><a href="https://www.coursera.org/account/accomplishments/records/J5ZPMFJ74PJ6">Data Science &amp; AI Applied to Business</a> | Universidad de Palermo, Coursera | Abr 2025</li>
-<li><a href="https://ude.my/UC-faddbf50-fc27-419c-bd19-feddc29eaf22/">Azure Data Factory for Data Engineers</a> | Udemy | Mar 2025</li>
-<li><a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-0edfb1e2-6470-473e-a536-e56bd1d64bbc.pdf">SQL - MySQL for Data Analytics and Business Intelligence</a> | 365 Careers, Udemy | Dic 2024</li>
-<li><a href="http://ude.my/UC-2afae1c6-3847-4024-a204-7b15ddb95a39/">Tableau Certified Data Analyst Training</a> | Udemy | Oct 2024</li>
-<li><a href="https://pub.coderhouse.com/legacy-certificates/66eec72e8adf97dea2d46c7e?lang=es">Ingeniería de Datos</a> | Coderhouse | Sep 2024</li>
-<li><a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-e622c053-ee64-4bb7-9d2b-c6da36f9dfcc.pdf">Python + SQL + Tableau: Integrating Python, SQL, and Tableau</a> | 365 Careers, Udemy | Abr 2024</li>
-<li><a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-de75c562-9d37-4bd8-9292-eb30e5a44f76.pdf">Statistics for Data Science and Business Analysis</a> | 365 Careers, Udemy | Mar 2024</li>
-<li><a href="https://www.udemy.com/certificate/UC-42672863-692c-4de4-929b-dc7bed5d95e5/">Data Modeling &amp; Relational Architecture</a> | EssentialSQL, Udemy | Ene 2024</li>
-<li><a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-fc7c1782-1a89-428a-91ad-a983149dc7ea.pdf">Power BI - Guía definitiva de DAX</a> | Udemy | Ene 2024</li>
-<li><a href="https://www.udemy.com/certificate/UC-86884ec2-3c5d-437c-acfb-b65b1382c65f/">Power Query – Data Transformation</a> | Udemy | Feb 2023</li>
-<li><a href="https://www.coursera.org/account/accomplishments/records/X55FN4FKXJ5K">Python for Data Science &amp; AI</a> | IBM, Coursera | May 2022</li>
-</ul>
-<h2>Idiomas</h2>
-<p>Español (nativo), Inglés (C1), Portugués (B2), Chino (A1)</p>
+<p class="certs-p"><a href="https://www.coursera.org/account/accomplishments/verify/QFUJ2F78X4EP">Linear Algebra for Machine Learning and Data Science</a> | DeepLearning.AI, Coursera | Mar 2026 · <a href="https://www.coursera.org/account/accomplishments/records/J5ZPMFJ74PJ6">Data Science &amp; AI Applied to Business</a> | Universidad de Palermo, Coursera | Abr 2025 · <a href="https://ude.my/UC-faddbf50-fc27-419c-bd19-feddc29eaf22/">Azure Data Factory for Data Engineers</a> | Udemy | Mar 2025 · <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-0edfb1e2-6470-473e-a536-e56bd1d64bbc.pdf">SQL - MySQL for Data Analytics and Business Intelligence</a> | 365 Careers, Udemy | Dic 2024 · <a href="http://ude.my/UC-2afae1c6-3847-4024-a204-7b15ddb95a39/">Tableau Certified Data Analyst Training</a> | Udemy | Oct 2024 · <a href="https://pub.coderhouse.com/legacy-certificates/66eec72e8adf97dea2d46c7e?lang=es">Ingeniería de Datos</a> | Coderhouse | Sep 2024 · <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-fc7c1782-1a89-428a-91ad-a983149dc7ea.pdf">Power BI - Guía definitiva de DAX</a> | Udemy | Ene 2024</p>
 <h2>Liderazgo y Voluntariado</h2>
 <div class="item keep"><h3>Vicepresidente de Relaciones Públicas (voluntario)</h3><p class="meta">Structures College Peru Toastmasters Club, Toastmasters International, Distrito 222 | Jul 2026 – Presente</p><p>Gestiono la presencia digital y las campañas del club según el manual de marca internacional.</p></div>
 </main>
